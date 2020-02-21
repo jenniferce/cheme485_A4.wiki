@@ -1,7 +1,7 @@
 ## Project Plan
 
 ### **Planning report: (2/26)**
-- [ ] Short abstract (2/22) - JE
+- [ ] Short abstract (2/24) - JE
 - [ ] BFD (2/22) - SF, MS
 - [ ] Reaction Kinetics (2/26) - All 
 - [ ] Thermodynamics package (2/22) - RC
