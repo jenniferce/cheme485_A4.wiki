@@ -4,8 +4,6 @@
 
 ![Block Flow Diagram](BFD.PNG)
 
-(description of how we got this --> ask chad about calculations?)
-
 ![](485Projectcalcs.png) (change calcs)
 
 ## Reaction Kinetics Data
