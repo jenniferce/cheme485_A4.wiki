@@ -31,5 +31,6 @@ Using the following molecular weights:
 
 Order of Magnitude Estimate of Design Cost:
 
-  Profit/hr = (3.96 kmol/hr DME) * (0.841 $/kg DME) / (74.12 kg/kmol DME) - (1.8 kmol/hr MeOH) * (0.672 $/kg MeOH) / (32.04 kg/kmol MeOH) = 0.00718 $/hr
-  Profit/year = Profit/hr * 8760 [hr/year] = 62.89 $/year
+  Profit/hr = (3.96 kmol/hr DME) * (0.841 $/kg DME) / (74.12 kg/kmol DME) - (1.8 kmol/hr MeOH) * (0.672 $/kg MeOH) / (32.04 kg/kmol MeOH) = **0.00718 $/hr**
+
+  Profit/year = Profit/hr * 8760 [hr/year] = **62.89 $/year**
