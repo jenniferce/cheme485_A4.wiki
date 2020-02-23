@@ -6,7 +6,7 @@
 
 (description of how we got this --> ask chad about calculations?)
 
-![](485Projectcalcs.png)
+![](485Projectcalcs.png) (change calcs)
 
 ## Reaction Kinetics Data
 
@@ -19,8 +19,8 @@ For selection of a thermodynamic package of our process we are using the package
 ## Order of Magnitude Estimate of Design Cost
 
 From calculations shown in Block Flow Diagram section above, overall material flow is as follows:
-- Methanol: 1.8 kmol/hr
-- DME: 3.96 kmol/hr
+- Methanol: 693 kmol/hr
+- DME: 629 kmol/hr
 
 From Table 8.4:
 - Methanol: 0.672 $/kg
@@ -33,6 +33,6 @@ Using the following molecular weights:
 
 Order of Magnitude Estimate of Design Cost:
 
-  Profit/hr = (3.96 kmol/hr DME) * (0.841 $/kg DME) / (74.12 kg/kmol DME) - (1.8 kmol/hr MeOH) * (0.672 $/kg MeOH) / (32.04 kg/kmol MeOH) = **0.00718 $/hr**
+  Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (693 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **2.43e4 $/hr**
 
-  Profit/year = Profit/hr * 8760 [hr/year] = **62.89 $/year**
+  Profit/year = Profit/hr * 8760 [hr/year] = **2.13e8 $/year**
