@@ -6,6 +6,8 @@
 
 (description of how we got this --> ask chad about calculations?)
 
+![](485Projectcalcs.PDF)
+
 ## Reaction Kinetics Data
 
 ## Thermodynamics Package and Simulation information
