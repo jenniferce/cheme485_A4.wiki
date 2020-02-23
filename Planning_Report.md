@@ -6,7 +6,7 @@
 
 (description of how we got this --> ask chad about calculations?)
 
-![](485Projectcalcs.PDF)
+![](485Projectcalcs.PNG)
 
 ## Reaction Kinetics Data
 
