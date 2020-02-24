@@ -1,5 +1,7 @@
 ## Abstract
 
+This project will address the 2018 AiChE design problem to perform a cost analysis on the production of dimethyl ether (DME) as an alternative transportation fuel. DME is an enticing fuel source because it has zero particulate emissions due to its lack of carbon to carbon bonds. DME can also be produced from a variety of sources including sustainable biomass, municipal solid waste, natural gas, or methanol, which will be explored in this report. Key deliverables in this project include a DME production rate of 250,000 US gal/day with a minimum purity of 98.5 mass% and a cost analysis, including calculations for the NPV and ROR. 
+
 ## Block Flow Diagram
 
 ![Block Flow Diagram](BFD.PNG)
@@ -7,6 +9,8 @@
 ![](485Projectcalcs.png) (change calcs)
 
 ## Reaction Kinetics Data
+
+
 
 ## Thermodynamics Package and Simulation information
 ![ThermoSelection](ThermoPackageSelection1.jpg)<br>
@@ -31,6 +35,6 @@ Using the following molecular weights:
 
 Order of Magnitude Estimate of Design Cost:
 
-  Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (693 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **2.43e4 $/hr**
+Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (693 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **2.43e4 $/hr**
 
   Profit/year = Profit/hr * 8760 [hr/year] = **2.13e8 $/year**
