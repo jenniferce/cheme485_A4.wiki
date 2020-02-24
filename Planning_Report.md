@@ -10,7 +10,12 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 
 ## Reaction Kinetics Data
 
+The AiChE prompt states that solid catalysts are suggested in the literature so we will start with the gamma-alumina oxide catalyst described in the prompt. The textbook also uses an amorphous alumina catalyst for a gas phase reaction of DME. 
 
+Above 250C the rate equation is given by: 
+-r_{methanol} = k_{0}exp\frac{E_{0}}{RT}p_{methanol}
+
+where k_{0} = 1.21e6 kmol/(m^3cat.h.kPa), E_{0} = 80.48 kJ/mol, and p_methanol is the partial pressure of methanol in kPa. 
 
 ## Thermodynamics Package and Simulation information
 ![ThermoSelection](ThermoPackageSelection1.jpg)<br>
