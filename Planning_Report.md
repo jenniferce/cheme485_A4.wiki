@@ -21,6 +21,7 @@ Additional kinetic data is provided in the prompt for the forward and reverse ga
 ![KineticData](kinetic_data.png)
 
 ![](\kinetic_data.png)
+![Kinetic Data](kinetic_data2.JPG)
 
 ## Thermodynamics Package and Simulation information
 ![ThermoSelection](ThermoPackageSelection1.jpg)<br>
