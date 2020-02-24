@@ -19,7 +19,7 @@ where <img src="https://latex.codecogs.com/gif.latex?k_{0}" title="k_{0}" /> = 1
 
 Additional kinetic data is provided in the prompt for the forward and reverse gas phase reaction:
 
-![Kinetic Data](kinetic_data.PNG)
+![Kinetic Data](kinetic_data.png)
 
 
 ## Thermodynamics Package and Simulation information
