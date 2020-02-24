@@ -7,7 +7,6 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 ![Block Flow Diagram](BFD.PNG)
 
 ![](485Projectcalcs.png) (change calcs)
-!(kinetic_data.png)
 
 ## Reaction Kinetics Data
 
@@ -20,6 +19,8 @@ where <img src="https://latex.codecogs.com/gif.latex?k_{0}" title="k_{0}" /> = 1
 
 Additional kinetic data is provided in the prompt for the forward and reverse gas phase reaction: 
 ![KineticData](kinetic_data.png)
+
+![](kinetic_data.png)
 
 ## Thermodynamics Package and Simulation information
 ![ThermoSelection](ThermoPackageSelection1.jpg)<br>
