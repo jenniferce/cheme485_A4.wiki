@@ -7,6 +7,7 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 ![Block Flow Diagram](BFD.PNG)
 
 ![](485Projectcalcs.png) (change calcs)
+!(kinetic_data.png)
 
 ## Reaction Kinetics Data
 
