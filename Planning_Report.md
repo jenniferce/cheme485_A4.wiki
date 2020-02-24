@@ -18,7 +18,7 @@ Above 250C the rate equation is given by: <br>
 where <img src="https://latex.codecogs.com/gif.latex?k_{0}" title="k_{0}" /> = 1.21e6 kmol/(m^3cat.h.kPa), <img src="https://latex.codecogs.com/gif.latex?E_{0}" title="E_{0}" /> = 80.48 kJ/mol, and <img src="https://latex.codecogs.com/gif.latex?p_{methanol}" title="p_{methanol}" /> is the partial pressure of methanol in kPa. 
 
 Additional kinetic data is provided in the prompt for the forward and reverse gas phase reaction: 
-![KineticData](kinetic_data.jpg)<br>
+![KineticData](kinetic_data.png)<br>
 
 ## Thermodynamics Package and Simulation information
 ![ThermoSelection](ThermoPackageSelection1.jpg)<br>
