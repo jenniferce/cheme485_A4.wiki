@@ -6,7 +6,7 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 
 ![Block Flow Diagram](BFD.PNG)
 
-![](485Projectcalcs.png) (change calcs)
+![](485Projectcalcs.png)
 
 ## Reaction Kinetics Data
 
@@ -31,7 +31,7 @@ For selection of a thermodynamic package of our process we are using the package
 ## Order of Magnitude Estimate of Design Cost
 
 From calculations shown in Block Flow Diagram section above, overall material flow is as follows:
-- Methanol: 693 kmol/hr
+- Methanol: 1386 kmol/hr
 - DME: 629 kmol/hr
 
 From Table 8.4:
@@ -45,6 +45,6 @@ Using the following molecular weights:
 
 Order of Magnitude Estimate of Design Cost:
 
-Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (693 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **2.43e4 $/hr**
+Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (1386 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **9366.87 $/hr**
 
-  Profit/year = Profit/hr * 8760 [hr/year] = **2.13e8 $/year**
+  Profit/year = Profit/hr * 8760 [hr/year] = **8.21e7 $/year**
