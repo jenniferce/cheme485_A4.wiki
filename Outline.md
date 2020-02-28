@@ -1,11 +1,11 @@
 ## Project Plan
 
 ### **Planning report: (2/26)**
-- [ ] Short abstract (2/24) - JE
+- [x] Short abstract (2/24) - JE
 - [x] BFD (2/22) - SF, MS
-- [ ] Reaction Kinetics (2/26) - All 
+- [x] Reaction Kinetics (2/26) - All 
 - [x] Thermodynamics package (2/22) - RC
-- [ ] Order of magnitude estimate of design costs (2/26) -SF, MS
+- [x] Order of magnitude estimate of design costs (2/26) -SF, MS
 
 ### **PFD: (3/4)** 
 - [ ] Pick catalyst - All 
