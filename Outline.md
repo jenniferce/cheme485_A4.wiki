@@ -12,7 +12,7 @@
 - [ ] Pick temperatures - All 
 - [ ] Aspen simulation - RC, JE
 - [ ] Visio - MS, SF
-
+- [ ] Decision Tree - All, MS
 
 ### **Final Project (3/9)**
 - [ ] Letter of transmittal - JE
