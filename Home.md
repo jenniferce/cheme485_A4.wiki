@@ -54,8 +54,8 @@ Decisions made:
 6. Separator feed preparation
   - We cool it down (***HOW***)
 7. Separation design
-  - Our three process components have 
+  - Our three process components have
 
 ## References
 
-[1] (Aiche problem statement)
+[1] Production and Cost Analysis of Dimethyl Ether for Transportation. (2017, June 19). Retrieved March 2, 2020, from https://www.aiche.org/sites/default/files/node/aiche-student-design-competition/production_and_cost_analysis_of_dimethyl_ether_for_transportation.pdf
