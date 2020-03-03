@@ -53,8 +53,15 @@ Decisions made:
   - To achieve the 11 bar reaction pressure, we pumped the liquid methanol and recycle feed to desired pressure.
 6. Separator feed preparation
   - We cool it down (***HOW***)
-7. Separation design
-  - Our three process components have
+7. Separation design (***Fix***)
+  - Our three process components have very different volatilities. At 1 atm:
+    - DME BP = -24 C
+    - Methanol BP = 64.7 C
+    - Water BP = 100 C
+  - DME has the largest difference in boiling point from the other components, therefore this is the easiest separation to perform, and is done first.
+  - We are separating three components, and therefore need two separators (N-1 separators for N components)
+8. Recycle design
+  - Our methanol stream is mostly separated from the other components, therefore can be recycled back into the process (***Fix***)
 
 ## References
 
