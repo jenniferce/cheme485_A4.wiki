@@ -12,5 +12,12 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 
 ![Block Flow Diagram for DME Process](BFD.PNG)
 
+
+## PFD
+
+Needed here:
+- PFD from VISIO with stream tables, equipment summaries, utility summary
+- PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
+
 ## Decision Process
 To design the process flow diagram included in this project, the following decisions were made regarding stream and equipment parameters. Justification for each decision is provided as well as a summary of chosen parameters at the end of this section.
