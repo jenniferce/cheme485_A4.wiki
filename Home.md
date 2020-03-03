@@ -24,17 +24,38 @@ To design the process flow diagram included in this project, the following decis
 
 Decisions made:
 1. Thermodynamic package for simulation
+  - **Peng Robinson with WS**
   - Due to presence of polar components and chosen pressure > 10 bar (decision process below) used Peng-Robinson with WS
 2. Catalyst type
-  - 
+  - **Solid Gamma Alumina Catalyst**
+  - Chose solid catalyst due to temperature flexibility (suitable for high temperatures, our reaction is exothermic and kinetics favor high temperature) and recommendation of solid catalyst use in literature [1].
 3. Phase of reaction
+  - **Gas phase**
+  - Due to choice of solid catalyst, gas phase reaction was chosen
 4. Reactor Parameters
   - Temperature
+    - **250 C**
+    - Kinetics data for chosen solid catalyst have a lower limit of application of 250 C. Our reaction is exothermic, and is equilibrium limited at high temperatures, however reaction kinetics favor high temperature. In order to determine our desired reaction temperature, we modeled our reactor in Aspen at 250 C, observed the conversion of methanol, and then modeled our reactor at 260, 270, and 280 C. We observed a decrease in methanol conversion as temperature increased. Therefore, we chose 250 C as our reaction temperature.
   - Pressure
+    - **11 bar**
+    - This is a gas phase reaction, therefore reaction rate is increased at higher reaction pressures due to higher partial pressures of reactants. Due to this, we decided on a pressure of 11 bar.
   - Type of reactor
+    - **Packed bed reactor**
+    - Due to the choice of a solid catalyst, we used a packed bed reactor as this provides vapor-catalyst contact needed for the reaction to proceed.
   - Adiabatic reactor
+    - We chose to model our reactor in Aspen as an adiabatic reactor due to the exothermic nature of our reaction, that will cause the temperature in the reactor to increase as the reaction proceeds, making a constant temperature model unrealistic. Alternatively, we could have chosen to use a cooling fluid in our reactor, however in an effort to design the most cost efficient and simple process, we decided to use a cooler in between two reactors and an adiabatic model.
   - Reactor length, diameter
+    -***Edit***
   - Reactors in series
+    - We chose to implement two reactors in series to achieve a higher conversion of methanol. To maintain a low reaction temperature based on the exothermic nature of the reaction, we included a cooler in between the two reactors.
 5. Reactor feed preparation
+  - To achieve the 250 C reactor inlet temperature, we implemented a (***What***)
+  - To achieve the 11 bar reaction pressure, we pumped the liquid methanol and recycle feed to desired pressure.
 6. Separator feed preparation
+  - We cool it down (***HOW***)
 7. Separation design
+  - Our three process components have 
+
+## References
+
+[1] (Aiche problem statement)
