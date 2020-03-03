@@ -21,3 +21,20 @@ Needed here:
 
 ## Decision Process
 To design the process flow diagram included in this project, the following decisions were made regarding stream and equipment parameters. Justification for each decision is provided as well as a summary of chosen parameters at the end of this section.
+
+Decisions made:
+1. Thermodynamic package for simulation
+  - Due to presence of polar components and chosen pressure > 10 bar (decision process below) used Peng-Robinson with WS
+2. Catalyst type
+  - 
+3. Phase of reaction
+4. Reactor Parameters
+  - Temperature
+  - Pressure
+  - Type of reactor
+  - Adiabatic reactor
+  - Reactor length, diameter
+  - Reactors in series
+5. Reactor feed preparation
+6. Separator feed preparation
+7. Separation design
