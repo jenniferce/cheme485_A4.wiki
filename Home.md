@@ -15,15 +15,51 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 **Figure 2: DME Block Flow Diagram**
 
 ## PFD
-Needed here:
-- PFD from VISIO with stream tables, equipment summaries, utility summary
 
 ![Equipment Labels](Equipment_labels.PNG)
 ![Process Flow Diagram](Visio_PFD.PNG)
 **Figure 3: DME Process Flow Diagram**
 
+
+**Table 1: Stream Table for Unit 400**
 ![Stream Table](stream_table.PNG)
+
+
+**Table 2: Utility Summary for Unit 400**
+![Utility Summary](utility_summary.PNG)
+
+
+**Table 3: Major Equipment Summary for Unit 400**
+![Heat Exchangers](heat_exchangers.PNG)
+![Pumps, Reactors, Towers](pumps_reactors_towers.PNG)
+![Vessels](vessels.PNG)
+
+Note: Details for Equipment Summary calculations located in Calculations section below
+
 - PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
+
+![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenFlowSnip.JPG)
+![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenStreamTable.JPG)
+
+- Reactor catalyst input: 
+
+![](https://github.com/jenniferce/cheme485_A4/blob/master/Catalyst.JPG)
+
+- Reaction inputs: 
+
+![](https://github.com/jenniferce/cheme485_A4/blob/master/Kinetics.JPG)
+![](https://github.com/jenniferce/cheme485_A4/blob/master/Equilibrium.JPG)
+
+- T-401 inputs: 
+
+![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Config.JPG)
+![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Stages.JPG)
+
+- T-402 inputs: 
+
+![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Config.JPG)
+![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Stages.JPG)
+
 
 ## Decision Process
 To design the process flow diagram included in this project, the following decisions were made regarding stream and equipment parameters. Justification for each decision is provided as well as a summary of chosen parameters at the end of this section.
