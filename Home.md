@@ -15,17 +15,19 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 **Figure 2: DME Block Flow Diagram**
 
 ## PFD
-Needed here:
-- PFD from VISIO with stream tables, equipment summaries, utility summary
 
 ![Equipment Labels](Equipment_labels.PNG)
 ![Process Flow Diagram](Visio_PFD.PNG)
 **Figure 3: DME Process Flow Diagram**
 
+
 **Table 1: Stream Table for Unit 400**
 ![Stream Table](stream_table.PNG)
 
+
 **Table 2: Utility Summary for Unit 400**
+![Utility Summary](utility_summary.PNG)
+
 
 **Table 3: Major Equipment Summary for Unit 400**
 ![Heat Exchangers](heat_exchangers.PNG)
