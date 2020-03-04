@@ -58,7 +58,7 @@ Note: Details for Equipment Summary calculations located in Calculations section
 - T-402 inputs: 
 
 ![Snip of T-402 1](T-402Config.JPG)
-![Snip of T-402 2](T-402Stages.JPG)
+![Snip of T-402 2](code/T-402Stages.JPG)
 
 ## Decision Process
 To design the process flow diagram included in this project, the following decisions were made regarding stream and equipment parameters. Justification for each decision is provided as well as a summary of chosen parameters at the end of this section.
