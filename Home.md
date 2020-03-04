@@ -51,23 +51,24 @@ Decisions made:
   - Adiabatic reactor
     - We chose to model our reactor in Aspen as an adiabatic reactor due to the exothermic nature of our reaction, that will cause the temperature in the reactor to increase as the reaction proceeds, making a constant temperature model unrealistic. Alternatively, we could have chosen to use a cooling fluid in our reactor, however in an effort to design the most cost efficient and simple process, we decided to use a cooler in between two reactors and an adiabatic model.
   - Reactor length, diameter
-    -***Edit***
+    - We chose a reactor height of 9.3 meters and a diameter of 2 meters based on flow requirements of the reactant feed stream in comparison to example processes in Appendix B of Turton. These specifications allow for sufficient flow to pass into the reactor while minimizing its cost.
   - Reactors in series
     - We chose to implement two reactors in series to achieve a higher conversion of methanol. To maintain a low reaction temperature based on the exothermic nature of the reaction, we included a cooler in between the two reactors.
 5. Reactor feed preparation
-  - To achieve the 250 C reactor inlet temperature, we implemented a (***What***)
+  - To achieve the 250 C reactor inlet temperature, we implemented two heat exchangers in series prior to the reactor. This design scheme was chosen over using a fired heater to increase the reactor inlet temperature because it was drastically cheaper.
   - To achieve the 11 bar reaction pressure, we pumped the liquid methanol and recycle feed to desired pressure.
 6. Separator feed preparation
-  - We cool it down (***HOW***)
-7. Separation design (***Fix***)
+  - We chose to use a heat exchanger (cooler) following the two reactors in series to lower the temperature sufficiently enough for entry to the first separator, T-401.
+7. Separation design
   - Our three process components have very different volatilities. At 1 atm:
     - DME BP = -24 C
     - Methanol BP = 64.7 C
     - Water BP = 100 C
   - DME has the largest difference in boiling point from the other components, therefore this is the easiest separation to perform, and is done first.
   - We are separating three components, and therefore need two separators (N-1 separators for N components)
+  - After DME is separated off the top of T-401, it is collected as product, and the methanol and water are fed into T-402 for separation. Because methanol and water are easily separated based off of their differences in boiling points, there are very little contaminants in the methanol recycle stream, and it is easily recycled back into the process to react again. The wastewater stream comes off the bottom of the separator and is treated in a wastewater treatment plant. This stream contains very little methanol and should be relatively easy to process.
 8. Recycle design
-  - Our methanol stream is mostly separated from the other components, therefore can be recycled back into the process (***Fix***)
+  - Our methanol stream is mostly separated from the other components, therefore can be recycled back into the process relatively easy, as mentioned in the previous section.
 
 ## References
 
