@@ -33,9 +33,32 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 ![Heat Exchangers](heat_exchangers.PNG)
 ![Pumps, Reactors, Towers](pumps_reactors_towers.PNG)
 ![Vessels](vessels.PNG)
+
 Note: Details for Equipment Summary calculations located in Calculations section below
 
 - PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
+
+![Snip of PFD from aspen](AspenFlowSnip.JPG)
+![Snip of Stream table](AspenStreamTable.JPG)
+
+- Reactor catalyst input: 
+
+![Snip of Reactor Catalyst](Catalyst.JPG)
+
+- Reaction inputs: 
+
+![Snip of Reaction Kinetics](Kinetics.JPG)
+![Snip of Reaction Equilibrium](Equilibrium.JPG)
+
+- T-401 inputs: 
+
+![Snip of T-401 1](T-401Config.JPG)
+![Snip of T-401 2](T-401Stages.JPG)
+
+- T-402 inputs: 
+
+![Snip of T-402 1](T-402Config.JPG)
+![Snip of T-402 2](T-402Stages.JPG)
 
 ## Decision Process
 To design the process flow diagram included in this project, the following decisions were made regarding stream and equipment parameters. Justification for each decision is provided as well as a summary of chosen parameters at the end of this section.
