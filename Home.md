@@ -126,7 +126,7 @@ Pumps
 Reactors
 -	Chose to model reactor as a packed bed
 -	Maximum pressure calculated using pressure vessel heuristic:
-  - Design pressure is 10% bar over maximum operating pressure, maximum operating pressure is 1.7 bar above normal operating pressure
+    - Design pressure is 10% bar over maximum operating pressure, maximum operating pressure is 1.7 bar above normal operating pressure
 
 Towers
 -	Chose 0.5 m spacing between trays based on heuristic
@@ -134,12 +134,12 @@ Towers
 
 Vessels
 -	V-401 is a storage vessel, and therefore we used storage vessel heuristics for sizing
-  - Heuristic for vessel volume – vessel should hold enough reactant to last between shipments
-  - We assumed a daily shipment of methanol. Our plant uses 6,368 gal/day of methanol based on plant feed. To err on the large side, our vessel has a volume of 9,000 gallons, or 34.11 m^3
-  - Length and diameter determined using L/D = 3
+    - Heuristic for vessel volume – vessel should hold enough reactant to last between shipments
+    - We assumed a daily shipment of methanol. Our plant uses 6,368 gal/day of methanol based on plant feed. To err on the large side, our vessel has a volume of 9,000 gallons, or 34.11 m^3
+    - Length and diameter determined using L/D = 3
 -	V-402 and V-403 are reflux drum. To size these we used the heuristic that reflux drums typically have a liquid holdup of 5 minutes when half full.
-  - Using reflux flow rates obtained in Aspen simulation, calculated volumes
-  - Using L/D = 3, calculated diameter and length of vessels
+    - Using reflux flow rates obtained in Aspen simulation, calculated volumes
+    - Using L/D = 3, calculated diameter and length of vessels
 
 
 ## References
