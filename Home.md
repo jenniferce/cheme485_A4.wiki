@@ -17,6 +17,9 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 
 Needed here:
 - PFD from VISIO with stream tables, equipment summaries, utility summary
+
+![Process Flow Diagram](Visio_PFD.PNG)
+
 - PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
 
 ## Decision Process
