@@ -41,21 +41,21 @@ Note: Details for Equipment Summary calculations located in Calculations section
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenFlowSnip.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenStreamTable.JPG)
 
-- Reactor catalyst input: 
+- Reactor catalyst input:
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Catalyst.JPG)
 
-- Reaction inputs: 
+- Reaction inputs:
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Kinetics.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Equilibrium.JPG)
 
-- T-401 inputs: 
+- T-401 inputs:
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Stages.JPG)
 
-- T-402 inputs: 
+- T-402 inputs:
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Stages.JPG)
@@ -105,6 +105,42 @@ Decisions made:
   - After DME is separated off the top of T-401, it is collected as product, and the methanol and water are fed into T-402 for separation. Because methanol and water are easily separated based off of their differences in boiling points, there are very little contaminants in the methanol recycle stream, and it is easily recycled back into the process to react again. The wastewater stream comes off the bottom of the separator and is treated in a wastewater treatment plant. This stream contains very little methanol and should be relatively easy to process.
 8. Recycle design
   - Our methanol stream is mostly separated from the other components, therefore can be recycled back into the process relatively easy, as mentioned in the previous section.
+
+## Calculations
+
+**Equipment Summary Calculations**
+
+Heat Exchangers
+-	Heat duty, Q, obtained from Aspen simulation
+-	Heat exchanger area obtained using Q=UAdTlm
+![Heat Exchanger Sizing](xer_sizing.PNG)
+-	Maximum pressure calculated using pressure vessel heuristic:
+  - Design pressure is 10% bar over maximum operating pressure, maximum operating pressure is 1.7 bar above normal operating pressure
+
+Pumps
+-	All pumps will be costed and designed as centrifugal
+-	All pumps modeled as 80% efficient
+-	Pump powers obtained from Aspen simulation
+-	Reflux pump powers obtained from a supplementary Aspen simulation incorporating the reflux flow rates, inlet and outlet pressure, and pump efficiency of 80%
+
+Reactors
+-	Chose to model reactor as a packed bed
+-	Maximum pressure calculated using pressure vessel heuristic:
+  - Design pressure is 10% bar over maximum operating pressure, maximum operating pressure is 1.7 bar above normal operating pressure
+
+Towers
+-	Chose 0.5 m spacing between trays based on heuristic
+-	Diameter was arbitrarily chosen to be below heuristic of L/D < 30, our L/D = 7
+
+Vessels
+-	V-401 is a storage vessel, and therefore we used storage vessel heuristics for sizing
+  - Heuristic for vessel volume – vessel should hold enough reactant to last between shipments
+  - We assumed a daily shipment of methanol. Our plant uses 6,368 gal/day of methanol based on plant feed. To err on the large side, our vessel has a volume of 9,000 gallons, or 34.11 m^3
+  - Length and diameter determined using L/D = 3
+-	V-402 and V-403 are reflux drum. To size these we used the heuristic that reflux drums typically have a liquid holdup of 5 minutes when half full.
+  - Using reflux flow rates obtained in Aspen simulation, calculated volumes
+  - Using L/D = 3, calculated diameter and length of vessels
+
 
 ## References
 
