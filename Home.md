@@ -15,7 +15,6 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 **Figure 2: DME Block Flow Diagram**
 
 ## PFD
-
 Needed here:
 - PFD from VISIO with stream tables, equipment summaries, utility summary
 
