@@ -1,4 +1,4 @@
-## Introduction
+![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Config.JPG)## Introduction
 
 Welcome to the cheme485_A4 wiki!
 
