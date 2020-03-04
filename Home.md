@@ -33,6 +33,7 @@ This project will address the 2018 AiChE design problem to perform a cost analys
 ![Heat Exchangers](heat_exchangers.PNG)
 ![Pumps, Reactors, Towers](pumps_reactors_towers.PNG)
 ![Vessels](vessels.PNG)
+Note: Details for Equipment Summary calculations located in Calculations section below
 
 - PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
 
