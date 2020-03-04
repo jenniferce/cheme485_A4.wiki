@@ -49,19 +49,19 @@ Note: Details for Equipment Summary calculations located in Calculations section
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Catalyst.JPG)
 
 
-**Reaction inputs**
+**Reaction inputs:**
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Kinetics.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Equilibrium.JPG)
 
 
-**T-401 inputs**
+**T-401 inputs:**
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Stages.JPG)
 
 
-**T-402 inputs**
+**T-402 inputs:**
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Stages.JPG)
@@ -93,6 +93,7 @@ Decisions made:
   - Adiabatic reactor
     - We chose to model our reactor in Aspen as an adiabatic reactor due to the exothermic nature of our reaction, that will cause the temperature in the reactor to increase as the reaction proceeds, making a constant temperature model unrealistic. Alternatively, we could have chosen to use a cooling fluid in our reactor, however in an effort to design the most cost efficient and simple process, we decided to use a cooler in between two reactors and an adiabatic model.
   - Reactor length, diameter
+    - **L = 9.3 m, D = 2 m**
     - We chose a reactor height of 9.3 meters and a diameter of 2 meters based on flow requirements of the reactant feed stream in comparison to example processes in Appendix B of Turton. These specifications allow for sufficient flow to pass into the reactor while minimizing its cost.
   - Reactors in series
     - We chose to implement two reactors in series to achieve a higher conversion of methanol. To maintain a low reaction temperature based on the exothermic nature of the reaction, we included a cooler in between the two reactors.
