@@ -22,7 +22,16 @@ Needed here:
 ![Process Flow Diagram](Visio_PFD.PNG)
 **Figure 3: DME Process Flow Diagram**
 
+**Table 1: Stream Table for Unit 400**
 ![Stream Table](stream_table.PNG)
+
+**Table 2: Utility Summary for Unit 400**
+
+**Table 3: Major Equipment Summary for Unit 400**
+![Heat Exchangers](heat_exchangers.PNG)
+![Pumps, Reactors, Towers](pumps_reactors_towers.PNG)
+![Vessels](vessels.PNG)
+
 - PFD (Main Flowsheet) from Aspen, along with snips of reactor and dist column inputs (to show level 2), snips of stream tables and any other relevant inputs
 
 ## Decision Process
