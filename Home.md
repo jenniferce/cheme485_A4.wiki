@@ -136,6 +136,14 @@ Notes:
 
 Notes:
 - Reactors R-401 and R-402 costed as S&T heat exchangers, however no utility is used, specified a 'custom utility' with 0 duty
+
+## Cost analysis
+Nnp = 12 <br>
+NOL = (6.29 + 0.23Nnp)^0.5 = 3.01 <br>
+Number of operators = NOL*4.5 = 13.54 = 14 <br>
+Operator salary = $59,580 (2010 value from Turton) <br>
+Cost of operting labor = $834,120 per year <br>
+
 ## Calculations
 
 **Equipment Summary Calculations**
