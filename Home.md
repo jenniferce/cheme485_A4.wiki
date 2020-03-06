@@ -113,6 +113,19 @@ Decisions made:
 8. Recycle design
     - Our methanol stream is mostly separated from the other components, therefore can be recycled back into the process relatively easy, as mentioned in the previous section.
 
+## Equipment Costing
+
+Notes:
+- assume max cw pressure 1 barg
+- assume max mps pressure 14 barg
+- assume max hps pressure 49 barg
+- **Centrifugal pumps minimum power is 1 kw**
+- **In capcost says pumps (with drive), do we need to cost drives?**
+  - Chad said look at pg 226, non conclusive but I don't think we need them?
+- **What to model reactors as?**
+  - model as shell and tube heat exchangers
+- **Diameter of towers were arbitrarily assigned --> reduce diameter to reduce costs?**
+
 ## Calculations
 
 **Equipment Summary Calculations**
