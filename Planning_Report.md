@@ -35,16 +35,16 @@ From calculations shown in Block Flow Diagram section above, overall material fl
 - DME: 629 kmol/hr
 
 From Table 8.4:
-- Methanol: 0.672 $/kg
+- Methanol: 0.391 $/kg
 - DME: 0.841 $/kg
 
 Using the following molecular weights:
 - Methanol: 32.04 kg/kmol
-- DME: 74.12 kg/kmol
+- DME: 46.07 kg/kmol
 
 
 Order of Magnitude Estimate of Design Cost:
 
-Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (74.12 kg/kmol DME) - (1386 kmol/hr MeOH) * (0.672 $/kg MeOH) * (32.04 kg/kmol MeOH) = **9366.87 $/hr**
+Profit/hr = (629 kmol/hr DME) * (0.841 $/kg DME) * (46.07 kg/kmol DME) - (1386 kmol/hr MeOH) * (0.391 $/kg MeOH) * (32.04 kg/kmol MeOH) = **7007.21 $/hr**
 
-  Profit/year = Profit/hr * 8760 [hr/year] = **8.21e7 $/year**
+  Profit/year = Profit/hr * 8760 [hr/year] = **6.14e7 $/year**
