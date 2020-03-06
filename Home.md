@@ -43,13 +43,6 @@ Note: Details for Equipment Summary calculations located in Calculations section
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenFlowSnip.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/AspenStreamTable.JPG)
 
-<<<<<<< HEAD
-- Reactor catalyst input:
-
-![](https://github.com/jenniferce/cheme485_A4/blob/master/Catalyst.JPG)
-
-- Reaction inputs:
-=======
 
 **Reactor catalyst input:**
 
@@ -57,27 +50,18 @@ Note: Details for Equipment Summary calculations located in Calculations section
 
 
 **Reaction inputs:**
->>>>>>> ca3fbcb21cb7f60dd4a0a23904e47e25bb84b75a
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Kinetics.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/Equilibrium.JPG)
 
-<<<<<<< HEAD
-- T-401 inputs:
-=======
 
 **T-401 inputs:**
->>>>>>> ca3fbcb21cb7f60dd4a0a23904e47e25bb84b75a
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-401Stages.JPG)
 
-<<<<<<< HEAD
-- T-402 inputs:
-=======
 
 **T-402 inputs:**
->>>>>>> ca3fbcb21cb7f60dd4a0a23904e47e25bb84b75a
 
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Config.JPG)
 ![](https://github.com/jenniferce/cheme485_A4/blob/master/T-402Stages.JPG)
