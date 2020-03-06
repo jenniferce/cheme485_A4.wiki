@@ -115,6 +115,9 @@ Decisions made:
 
 ## Equipment Costing
 
+![Equipment Costing 1](eq_cost1.PNG)
+![Equipment Costing 2](eq_cost2.PNG)
+
 Notes:
 - assume max cw pressure 1 barg
 - assume max mps pressure 14 barg
@@ -126,6 +129,13 @@ Notes:
   - model as shell and tube heat exchangers
 - **Diameter of towers were arbitrarily assigned --> reduce diameter to reduce costs?**
 
+## Utilities Costing
+
+![Utilities Cost 1](ut_cost1.PNG)
+![Utilities Cost 2](ut_cost2.PNG)
+
+Notes:
+- Reactors R-401 and R-402 costed as S&T heat exchangers, however no utility is used, specified a 'custom utility' with 0 duty
 ## Calculations
 
 **Equipment Summary Calculations**
