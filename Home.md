@@ -152,6 +152,10 @@ Cost of operting labor = $834,120 per year <br>
 
 ![Materials Costing](material_costing.PNG)
 
+Note:
+- To approximate water treatment costs, secondary wastewater treatment used with above quantity of dilution water.
+- Catalyst costing as detailed above in 'Cost of Catalyst'
+
 ### Cost of Manufacturing
 
 ![Cost of Manufacturing 1](comd1.PNG)
