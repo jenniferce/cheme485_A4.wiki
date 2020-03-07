@@ -129,6 +129,11 @@ Notes:
   - model as shell and tube heat exchangers
 - **Diameter of towers were arbitrarily assigned --> reduce diameter to reduce costs?**
 
+Catalyst Costing:
+- Use $ 4.65 /lb
+- Use 12 month catalyst life
+- 
+
 ## Utilities Costing
 
 ![Utilities Cost 1](ut_cost1.PNG)
