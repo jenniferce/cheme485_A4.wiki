@@ -141,12 +141,30 @@ Operator salary = $59,580 (2010 value from Turton) <br>
 Cost of operting labor = $834,120 per year <br>
 
 ### Cost of Catalyst
-Catalyst Costing:
 - Use $ 4.65 /lb [1]
 - Use 12 month catalyst life [1]
 - Use reactor volume
 - Obtain kg/hr flow rate, input into CAPCOST
+
 ![](Catalyst_costing.PNG)
+
+### Materials Costing
+
+![Materials Costing](material_costing.PNG)
+
+### Cost of Manufacturing
+
+![Cost of Manufacturing 1](comd1.PNG)
+![Cost of Manufacturing 2](comd2.PNG)
+
+Note:
+- Used default cost of land from CAPCOST
+- Used default taxation rate
+- Used interest rate of 8% [1]
+- Used salvage value as 10% of FCI
+- Used calculated value of cost of operating labor
+- Used project life of 20 years [1]
+
 
 ## Calculations
 
