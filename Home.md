@@ -2,7 +2,7 @@
 
 Welcome to the cheme485_A4 wiki!
 
-This project will address the 2018 AiChE design problem to perform a cost analysis on the production of dimethyl ether (DME) as an alternative transportation fuel. DME is an enticing fuel source because it has zero particulate emissions due to its lack of carbon to carbon bonds. DME can also be produced from a variety of sources including sustainable biomass, municipal solid waste, natural gas, or methanol, which will be explored in this report. Key deliverables in this project include a DME production rate of 250,000 US gal/day with a minimum purity of 98.5 mass% and a cost analysis, including calculations for the NPV and ROR.
+This project will address the 2018 AIChE design problem to perform a cost analysis on the production of dimethyl ether (DME) as an alternative transportation fuel. DME is an enticing fuel source because it has zero particulate emissions due to its lack of carbon to carbon bonds. DME can also be produced from a variety of sources including sustainable biomass, municipal solid waste, natural gas, or methanol, which will be explored in this report. Key deliverables in this project include a DME production rate of 250,000 US gal/day with a minimum purity of 98.5 mass% and a cost analysis, including calculations for the NPV and ROR.
 
 ## Concept Diagram
 
@@ -143,11 +143,15 @@ Notes:
 - Reactors R-401 and R-402 costed as S&T heat exchangers, however no utility is used, specified a 'custom utility' with 0 duty
 
 ## Cost analysis
+### Cost of Operating Labor
 Nnp = 12 <br>
 NOL = (6.29 + 0.23Nnp)^0.5 = 3.01 <br>
 Number of operators = NOL*4.5 = 13.54 = 14 <br>
 Operator salary = $59,580 (2010 value from Turton) <br>
 Cost of operting labor = $834,120 per year <br>
+
+### Cost of Catalyst
+![](Catalyst_costing.PNG)
 
 ## Calculations
 
