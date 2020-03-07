@@ -122,17 +122,7 @@ Notes:
 - assume max cw pressure 1 barg
 - assume max mps pressure 14 barg
 - assume max hps pressure 49 barg
-- **Centrifugal pumps minimum power is 1 kw**
-- **In capcost says pumps (with drive), do we need to cost drives?**
-  - Chad said look at pg 226, non conclusive but I don't think we need them?
-- **What to model reactors as?**
-  - model as shell and tube heat exchangers
-- **Diameter of towers were arbitrarily assigned --> reduce diameter to reduce costs?**
-
-Catalyst Costing:
-- Use $ 4.65 /lb
-- Use 12 month catalyst life
-- 
+- Packed bed reactors are modeled as shell and tube heat exchangers
 
 ## Utilities Costing
 
@@ -151,6 +141,11 @@ Operator salary = $59,580 (2010 value from Turton) <br>
 Cost of operting labor = $834,120 per year <br>
 
 ### Cost of Catalyst
+Catalyst Costing:
+- Use $ 4.65 /lb [1]
+- Use 12 month catalyst life [1]
+- Use reactor volume
+- Obtain kg/hr flow rate, input into CAPCOST
 ![](Catalyst_costing.PNG)
 
 ## Calculations
