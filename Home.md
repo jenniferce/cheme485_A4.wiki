@@ -17,7 +17,7 @@ This project will address the 2018 AIChE design problem to perform a cost analys
 ## PFD
 
 ![Equipment Labels](Equipment_labels.PNG)
-![Process Flow Diagram](Visio_PFD.PNG)
+![Process Flow Diagram](Visio_PFD_updated.PNG)
 **Figure 3: DME Process Flow Diagram**
 <br> <br>
 
