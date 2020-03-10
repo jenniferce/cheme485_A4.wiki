@@ -15,18 +15,19 @@
 - [x] Decision Tree - All, MS
 
 ### **Final Project (3/9)**
-- [ ] Letter of transmittal - JE
+- [x] Letter of transmittal - JE
 - [ ] Abstract or executive summary - RC
 - [ ] Introduction  - SF
 - [x] PFD - completed
 - [x] Stream Flow tables - completed
-- [ ] Manufacturing cost summary - MS
+- [x] Manufacturing cost summary - MS
 - [ ] Investment summary  - JE
-- [ ] Equipment summary  - RC   
+- [x] Equipment summary  - RC   
 - [ ] Determine the production cost of DME - All
 - [ ] Incentives to switch from low sulfur diesel to DME - All 
-- [ ] Discussion - SF
-- [ ] Conclusion  - MS
+- [x] Discussion - SF
+- [x] Conclusion  - MS
 - [ ] Recommendations - JE
+- [x] References - all
 - [ ] Appendix - RC 
 - [ ] Equations - SF
