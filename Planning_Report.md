@@ -35,8 +35,8 @@ From calculations shown in Block Flow Diagram section above, overall material fl
 - DME: 629 kmol/hr
 
 From Table 8.4:
-- Methanol: 0.391 $/kg
-- DME: 0.841 $/kg
+- Methanol: 0.391 $/kg [3]
+- DME: 0.841 $/kg [2]
 
 Using the following molecular weights:
 - Methanol: 32.04 kg/kmol
